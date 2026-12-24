@@ -2,11 +2,12 @@
 
 # Hi, I'm Rushikesh Khaire 👋
 
-### Artificial Intelligence And Data Science Student | Data Analyst & Agentic AI Developer
+### Data Analyst & Agentic AI Developer
+
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<em>✏️ The tools you reach for, in a sentence.</em>
+<em> "Exploring the power of data, AI agents, and automation to solve real-world problems.".</em>
 
 [![GitHub](https://img.shields.io/badge/GitHub-rushikeshkhaire07-181717?style=for-the-badge&logo=github)](https://github.com/rushikeshkhaire07)
 
@@ -49,22 +50,22 @@
 
 ### 🎓 [PharmaTrack-Medicine_expiry_tracking]([https://github.com/rushikeshkhaire07?tab=repositories](https://github.com/Rushikeshkhaire07/PharmaTrack-Medicine_expiry_tracking))
 
-<em>✏️ PharmaTrack: Medicine Expiry Tracking And Alert System
+<em> PharmaTrack: Medicine Expiry Tracking And Alert System
 .</em>
 
-- <em>✏️ Multi-Role User Layer.</em>
-- <em>✏️ Expiry Analysis Engine. </em>
-- <em>✏️ Input Validation & Audit Logging.</em>
-- <em>✏️ Dashboard, Expiry Calendar & Reports.</em>
+- <em> Multi-Role User Layer.</em>
+- <em> Expiry Analysis Engine. </em>
+- <em> Input Validation & Audit Logging.</em>
+- <em> Dashboard, Expiry Calendar & Reports.</em>
 
 ### 🛒 [ RAG Expense Tracker]([https://github.com/rushikeshkhaire07?tab=repositories](https://github.com/Rushikeshkhaire07/rag-expense-tracker))
 
-<em>✏️ A local-first personal expense tracker built with Streamlit, SQLite, ChromaDB, Sentence Transformers, Tesseract OCR, and Ollama — designed around accuracy, privacy, and zero LLM hallucinations.</em>
+<em> A local-first personal expense tracker built with Streamlit, SQLite, ChromaDB, Sentence Transformers, Tesseract OCR, and Ollama — designed around accuracy, privacy, and zero LLM hallucinations.</em>
 
-- <em>✏️ Expense CRUD (Expenses tab).</em>
-- <em>✏️ Hybrid RAG Chat (RAG Chat tab).</em>
-- <em>✏️ Automatic SQLite ↔ ChromaDB Sync.</em>
-- <em>✏️ Receipt Upload with OCR (Receipt OCR tab).</em>
+- <em> Expense CRUD (Expenses tab).</em>
+- <em> Hybrid RAG Chat (RAG Chat tab).</em>
+- <em> Automatic SQLite ↔ ChromaDB Sync.</em>
+- <em> Receipt Upload with OCR (Receipt OCR tab).</em>
 
 ## 🎯 Current Interests
 
@@ -108,6 +109,6 @@ rushikesh-khaire-aa6a9a27a
 
 <div align="center">
 
-<em>"Dream big. Build smart. Stay consistent. Let your work speak."</em>
+<h3>"Dream big. Build smart. Stay consistent. Let your work speak."</h3>
 
 </div>
