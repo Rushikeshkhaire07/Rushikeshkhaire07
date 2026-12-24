@@ -73,18 +73,38 @@
  🔍 Exploring Large Language Models (LLMs), RAG, and AI-powered applications.<br>
  📚 Continuously learning emerging technologies and improving software development skills.<br>
  🗄️ Working with SQL, relational databases, and vector databases.
+
  
 ## 📊 GitHub Overview
 
 <div align="center">
 
-![GitHub Stats](https://www.gitskins.com/api/section/stats?username=rushikeshkhaire07&theme=github-dark&mode=dark)
-
-![Top Languages](https://www.gitskins.com/api/section/stack?username=rushikeshkhaire07&theme=github-dark&mode=dark)
+![](https://github-readme-stats.shion.dev/api?username=rushikeshkhaire07&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=rushikeshkhaire07&theme=shadow_blue&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=rushikeshkhaire07&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 </div>
 
 ---
+
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/www.linkedin.com/in/
+rushikesh-khaire-aa6a9a27a
+/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/rishhhiii.khaire/" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="mailto:rushikeshkhaire555@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
+
 
 <div align="center">
 
