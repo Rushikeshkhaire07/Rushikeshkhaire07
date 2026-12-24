@@ -68,11 +68,12 @@
 
 ## 🎯 Current Interests
 
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-
+ 📊 Building interactive dashboards and data-driven solutions using Power BI and Python.
+ 🧠 Learning Machine Learning and predictive analytics techniques.
+ 🔍 Exploring Large Language Models (LLMs), RAG, and AI-powered applications.
+ 📚 Continuously learning emerging technologies and improving software development skills.
+ 🗄️ Working with SQL, relational databases, and vector databases.
+ 
 ## 📊 GitHub Overview
 
 <div align="center">
