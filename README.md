@@ -47,23 +47,24 @@
 
 ## 🚀 Featured Projects
 
-### 🎓 [CampusTech — Campus Resource Booking System](https://github.com/rushikeshkhaire07?tab=repositories)
+### 🎓 [PharmaTrack-Medicine_expiry_tracking]([https://github.com/rushikeshkhaire07?tab=repositories](https://github.com/Rushikeshkhaire07/PharmaTrack-Medicine_expiry_tracking))
 
-<em>✏️ The tools you reach for, in a sentence.</em>
+<em>✏️ PharmaTrack: Medicine Expiry Tracking And Alert System
+.</em>
 
-- <em>✏️ The tools you reach for, in a sentence.</em>
-- <em>✏️ The tools you reach for, in a sentence.</em>
-- <em>✏️ The tools you reach for, in a sentence.</em>
-- <em>✏️ The tools you reach for, in a sentence.</em>
+- <em>✏️ Multi-Role User Layer.</em>
+- <em>✏️ Expiry Analysis Engine. </em>
+- <em>✏️ Input Validation & Audit Logging.</em>
+- <em>✏️ Dashboard, Expiry Calendar & Reports.</em>
 
-### 🛒 [Kitchen Utensil Inventory & Shopping Cart System](https://github.com/rushikeshkhaire07?tab=repositories)
+### 🛒 [ RAG Expense Tracker]([https://github.com/rushikeshkhaire07?tab=repositories](https://github.com/Rushikeshkhaire07/rag-expense-tracker))
 
-<em>✏️ Say this in your own words.</em>
+<em>✏️ A local-first personal expense tracker built with Streamlit, SQLite, ChromaDB, Sentence Transformers, Tesseract OCR, and Ollama — designed around accuracy, privacy, and zero LLM hallucinations.</em>
 
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
+- <em>✏️ Expense CRUD (Expenses tab).</em>
+- <em>✏️ Hybrid RAG Chat (RAG Chat tab).</em>
+- <em>✏️ Automatic SQLite ↔ ChromaDB Sync.</em>
+- <em>✏️ Receipt Upload with OCR (Receipt OCR tab).</em>
 
 ## 🎯 Current Interests
 
