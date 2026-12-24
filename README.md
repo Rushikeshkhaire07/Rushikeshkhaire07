@@ -68,10 +68,10 @@
 
 ## 🎯 Current Interests
 
- 📊 Building interactive dashboards and data-driven solutions using Power BI and Python.
- 🧠 Learning Machine Learning and predictive analytics techniques.
- 🔍 Exploring Large Language Models (LLMs), RAG, and AI-powered applications.
- 📚 Continuously learning emerging technologies and improving software development skills.
+ 📊 Building interactive dashboards and data-driven solutions using Power BI and Python.<br>
+ 🧠 Learning Machine Learning and predictive analytics techniques.<br>
+ 🔍 Exploring Large Language Models (LLMs), RAG, and AI-powered applications.<br>
+ 📚 Continuously learning emerging technologies and improving software development skills.<br>
  🗄️ Working with SQL, relational databases, and vector databases.
  
 ## 📊 GitHub Overview
@@ -88,8 +88,6 @@
 
 <div align="center">
 
-<em>✏️ Say this in your own words.</em>
+<em>"Dream big. Build smart. Stay consistent. Let your work speak."</em>
 
 </div>
-
-<p align="center"><sub>Rushikesh khaire · <a href="https://www.gitskins.com/readme-generator?template=community-musab-said-mohamed-nmu3">Musab Said Mohamed</a> template by <a href="https://www.gitskins.com/creators/MusabMohamed1">@MusabMohamed1</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
