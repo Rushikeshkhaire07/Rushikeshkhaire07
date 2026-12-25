@@ -49,7 +49,7 @@
 ## 🚀 Featured Projects
 
 
-### 🎓 [MisTrack-An Intelligent System for Diagnosing and Correcting Misconceptions]([(https://github.com/Rushikeshkhaire07/MisTrack-An-Intelligent-System-for-Diagnosing-and-Correcting-Misconceptions))
+### 🧠 [MisTrack-An Intelligent System for Diagnosing and Correcting Misconceptions]([(https://github.com/Rushikeshkhaire07/MisTrack-An-Intelligent-System-for-Diagnosing-and-Correcting-Misconceptions))
 <em> Most AI coding assistants hand learners complete, copy-pasteable answers — and frequently hallucinate citations when retrieved documents don't match the question. MisTrack solves both problems.</em>
 
 - <em> Hints & Techniques Only (Zero Full Code).</em>
@@ -58,7 +58,7 @@
 - <em> Zero Code Execution.</em>
 
 
-### 🎓 [PharmaTrack-Medicine_expiry_tracking]([https://github.com/rushikeshkhaire07?tab=repositories](https://github.com/Rushikeshkhaire07/PharmaTrack-Medicine_expiry_tracking))
+### 🏥 [PharmaTrack-Medicine_expiry_tracking]([https://github.com/rushikeshkhaire07?tab=repositories](https://github.com/Rushikeshkhaire07/PharmaTrack-Medicine_expiry_tracking))
 
 <em> PharmaTrack: Medicine Expiry Tracking And Alert System.</em>
 
